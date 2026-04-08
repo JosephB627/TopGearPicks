@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Gear Picks | Honest Product Recommendations</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+}
+header {
+  background: #111827;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+nav {
+  background: #1f2937;
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #1d4ed8;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Top Gear Picks</h1>
+<p>Simple, honest recommendations for gear that actually works.</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Best Headsets</a>
+<a href="#">PC Accessories</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Best Budget Gaming Headset (Under $100)</h2>
+<p>This headset delivers strong directional audio for competitive gaming without breaking the bank.</p>
+<button>View on Amazon</button>
+</div>
+
+<div class="card">
+<h2>Best Lightweight Gaming Mouse</h2>
+<p>Perfect for FPS players who want fast movement and precision tracking.</p>
+<button>View on Amazon</button>
+</div>
+
+<div class="card">
+<h2>Best Desk Setup Upgrade</h2>
+<p>A simple accessory that dramatically improves comfort and productivity.</p>
+<button>View on Amazon</button>
+</div>
+
+</div>
+
+<footer>
+<p>As an Amazon Associate I earn from qualifying purchases.</p>
+<p>© 2026 Top Gear Picks</p>
+</footer>
+
+</body>
+</html>
